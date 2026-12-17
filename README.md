@@ -41,5 +41,6 @@ Bot: ...
 - It can make up facts about people, companies and recent topics it was not trained on (for example, it described "Claude AI" as a French artist/singer). Use it for simple concept explanations, not for facts
 - It runs on CPU, so answers take a few seconds
 
-## Credits
-Course project (Generative AI module, IT Roots) using the pre-trained SmolLM2-360M-Instruct model by Hugging Face.
+## Author
+-Ishwari Korbu
+
